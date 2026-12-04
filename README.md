@@ -389,3 +389,4 @@ protocol document, so the next person who finds a DCT2000 at a thrift
 store can bring it back to life too.
 
 License: GPLv3 (see [LICENSE](LICENSE)).
+
